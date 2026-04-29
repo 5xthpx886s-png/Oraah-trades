@@ -1,0 +1,2 @@
+# Oraah-trades
+Trading AI 
